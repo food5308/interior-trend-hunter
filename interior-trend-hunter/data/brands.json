@@ -1,0 +1,652 @@
+[
+  {
+    "name": "제품",
+    "mentions": 7,
+    "sentiment_score": 2.0,
+    "growth_rate": 1.0,
+    "rising_score": 64.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "실내화",
+    "mentions": 5,
+    "sentiment_score": 2.0,
+    "growth_rate": 1.0,
+    "rising_score": 64.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "테이블",
+    "mentions": 4,
+    "sentiment_score": 2.0,
+    "growth_rate": 1.0,
+    "rising_score": 64.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "시계",
+    "mentions": 4,
+    "sentiment_score": 2.0,
+    "growth_rate": 1.0,
+    "rising_score": 64.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "삼성전자",
+    "mentions": 4,
+    "sentiment_score": 2.0,
+    "growth_rate": 1.0,
+    "rising_score": 64.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "커피",
+    "mentions": 5,
+    "sentiment_score": 1.5,
+    "growth_rate": 1.0,
+    "rising_score": 63.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "머신",
+    "mentions": 4,
+    "sentiment_score": 1.5,
+    "growth_rate": 1.0,
+    "rising_score": 63.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "조명",
+    "mentions": 9,
+    "sentiment_score": 1.0,
+    "growth_rate": 1.0,
+    "rising_score": 62.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "액자",
+    "mentions": 5,
+    "sentiment_score": 1.0,
+    "growth_rate": 1.0,
+    "rising_score": 62.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "수납",
+    "mentions": 5,
+    "sentiment_score": 1.0,
+    "growth_rate": 1.0,
+    "rising_score": 62.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "이해",
+    "mentions": 5,
+    "sentiment_score": 1.0,
+    "growth_rate": 1.0,
+    "rising_score": 62.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "러그",
+    "mentions": 4,
+    "sentiment_score": 1.0,
+    "growth_rate": 1.0,
+    "rising_score": 62.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "감성",
+    "mentions": 3,
+    "sentiment_score": 1.0,
+    "growth_rate": 1.0,
+    "rising_score": 62.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "신혼",
+    "mentions": 8,
+    "sentiment_score": 0.83,
+    "growth_rate": 1.0,
+    "rising_score": 61.67,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "거실",
+    "mentions": 4,
+    "sentiment_score": 0.75,
+    "growth_rate": 1.0,
+    "rising_score": 61.5,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "소파",
+    "mentions": 4,
+    "sentiment_score": 0.67,
+    "growth_rate": 1.0,
+    "rising_score": 61.33,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "감사",
+    "mentions": 7,
+    "sentiment_score": 0.6,
+    "growth_rate": 1.0,
+    "rising_score": 61.2,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "인테리어",
+    "mentions": 12,
+    "sentiment_score": 0.5,
+    "growth_rate": 1.0,
+    "rising_score": 61.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "생각",
+    "mentions": 5,
+    "sentiment_score": 0.5,
+    "growth_rate": 1.0,
+    "rising_score": 61.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "집들이",
+    "mentions": 5,
+    "sentiment_score": 0.4,
+    "growth_rate": 1.0,
+    "rising_score": 60.8,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "행복",
+    "mentions": 9,
+    "sentiment_score": 0.38,
+    "growth_rate": 1.0,
+    "rising_score": 60.75,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "영상",
+    "mentions": 16,
+    "sentiment_score": 0.36,
+    "growth_rate": 1.0,
+    "rising_score": 60.73,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "정보",
+    "mentions": 9,
+    "sentiment_score": 0.33,
+    "growth_rate": 1.0,
+    "rising_score": 60.67,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "나중",
+    "mentions": 3,
+    "sentiment_score": 0.33,
+    "growth_rate": 1.0,
+    "rising_score": 60.67,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "구축",
+    "mentions": 3,
+    "sentiment_score": 0.33,
+    "growth_rate": 1.0,
+    "rising_score": 60.67,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "완벽",
+    "mentions": 3,
+    "sentiment_score": 0.33,
+    "growth_rate": 1.0,
+    "rising_score": 60.67,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "진심",
+    "mentions": 3,
+    "sentiment_score": 0.33,
+    "growth_rate": 1.0,
+    "rising_score": 60.67,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "결혼",
+    "mentions": 7,
+    "sentiment_score": 0.29,
+    "growth_rate": 1.0,
+    "rising_score": 60.57,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "미감",
+    "mentions": 6,
+    "sentiment_score": 0.2,
+    "growth_rate": 1.0,
+    "rising_score": 60.4,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "아파트",
+    "mentions": 6,
+    "sentiment_score": 0.2,
+    "growth_rate": 1.0,
+    "rising_score": 60.4,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "공간",
+    "mentions": 7,
+    "sentiment_score": 0.14,
+    "growth_rate": 1.0,
+    "rising_score": 60.29,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "경제",
+    "mentions": 10,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "영어",
+    "mentions": 9,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "배관",
+    "mentions": 5,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "공부",
+    "mentions": 5,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "스터디",
+    "mentions": 5,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "가족",
+    "mentions": 4,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "시사",
+    "mentions": 4,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "무아",
+    "mentions": 3,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "인생",
+    "mentions": 3,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "식대",
+    "mentions": 3,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "ppc",
+    "mentions": 3,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "안녕",
+    "mentions": 3,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "모녀",
+    "mentions": 3,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "관련",
+    "mentions": 3,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "구매",
+    "mentions": 3,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "관심",
+    "mentions": 3,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "부탁",
+    "mentions": 3,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "다양",
+    "mentions": 3,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  },
+  {
+    "name": "언니",
+    "mentions": 3,
+    "sentiment_score": 0.0,
+    "growth_rate": 1.0,
+    "rising_score": 60.0,
+    "related_keywords": [],
+    "sources": [
+      "YouTube"
+    ],
+    "first_discovered": "2026-02-08T16:49:12.457573",
+    "updated_at": "2026-02-08T16:49:12.457573"
+  }
+]
